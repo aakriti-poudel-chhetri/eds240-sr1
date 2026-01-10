@@ -1,0 +1,76 @@
+---
+title: "Pre-course self reflection (SR #1)"
+author: "Aakriti Poudel"
+date: 2026-01-09
+---
+
+::: {.callout-note}
+*For the full assignment description and grading specifications, please see the course website: <https://eds-240-data-viz.github.io/course-materials/assignments/SR1-precourse.html>*
+:::
+
+## Outline your learning goals & plan: 
+
+  - [ ] **1. Which learning goals from the syllabus are you most excited about?**
+  
+  *Answer*: I am excited to learn about the data visualization process and techniques that we are going to cover in this course. The day 1 presentation on the history of data visualization was interesting, especially the examples of modern visualizations, such as the one showing increasing global temperatures, which I found really cool. I am hoping to be able to create similar diagrams by the end of this quarter.
+  
+
+  - [ ] **2. What do you hope to get out of this class?**
+  
+  *Answer*: I am a visual person. I can better understand visual representation rather than text. That's why I hope I might be able to better communicate with my graphs and figures that I learn from this course.
+
+
+  - [ ] **3. How do you plan on accomplishing your learning goals for this course? *Note:* be specific here! Instead of writing, “I will complete homework assignments” or “I will study,” you can make these more specific strategies: “I will create a schedule to map out assignments“ (elaborate on this), “I will use the homework assignments as opportunities to practice X,” I will communicate with classmates to ask for help after trying X,” “I will participate in online learning communities, such as TidyTuesday...” etc.**
+
+   *Answer*: My plan to accomplish my learning goals is as follows:
+   - Since I am working this quarter, I keep and track all my schedule and commitments on a calendar. I have my reminders and deadlines for my assignments on both my phone and laptop. In addition, I use a physical checklist for my to do list, which helps me stay organized and remember tasks.
+   - I try to start assignments as early as possible, usually within a day or two of their release so that I would know which areas of the assignment I struggle with, and discuss them during office hours. 
+   - I will continue doing group study sessions. I have a set group of cohorts I study with, and we have been doing this since summer quarter.
+   - I am trying to use Obsidian notes to organize my notes this quarter. I am looking forward to seeing how it goes.
+
+## (Optional) Help me get to know you better!
+
+  - [ ] **1. Where are you coming from (e.g. “I recently finished my undergraduate degree”, “I've been working in industry X for Y years”)?** 
+
+     *Answer*: I am an international student from Nepal, a South Asian country. I moved here in July to join the MEDS program. Before this, I worked for over a decade with a national NGO in Nepal. Throughout my career, I was involved in projects focused on natural resource management, sustainable forest management, biodiversity conservation, climate change mitigation and adaptation, and environmental sustainability. I hold a master’s degree in Environmental Management and a bachelor’s degree in Environmental Science. 
+
+  - [ ] **2. If you have a particular career goal in mind, how does this course apply to your future career, if at all?**
+
+    *Answer*: Yes, I have a clear career goal. With the MEDS degree, I am interested in working with corporate industries that integrate environmental and social responsibility into their policies and operations, and promote sustainable, accountable practices. I am also interested in climate technologies and research laboratories that invest in scientific environmental research and development. 
+
+  - [ ] **3. What do you wish your instructors knew about you, but don't?**
+
+    *Answer*: I have been out of academia for more than a decade. Since joining the MEDS program, I have realized that many things have changed such as the way professors teach, the grading system, and even the nature of assignments. It is totally different from where I come from and from what I am used to. Additionally, most of my cohorts are young and recent graduates, and at times I feel like I lag behind because it takes me long time to grasp the concepts being taught in class.
+
+  - [ ] **4. What kinds of assignments, skills, or behaviors have you felt most comfortable with / enjoy from past classes? Why do you enjoy them?**
+
+    *Answer*: I like in-class labs because they help me understand concepts more practically than lecture-only classes. I prefer assignments that involve coding rather than only written work. I am also more comfortable with assignments that allow me to create virtual representations of data, as this helps me learn more effectively.
+  
+  - [ ] **5. How confident do you feel in your data visualization skills? Why?**
+
+  *Answer*: I have been working with the ggplot for few months now, and I comfortable with creating the basic to intermediate graph in the ggplot. I still feel whenever I make an advanced ggplot visual representation, it takes time to figure out things. We also studied making maps in geospatial analysis classes in the fall quarter, which was interesting and tough at the sometime. Thus, overall, I would say that sometimes I am confident, and sometimes I am not depending on how I would like to the interpret my data.
+
+  - [ ] **6. How confident do you feel in your coding skills (primarily R, but feel free to elaborate on any of the languages you’ve used)? Why?** 
+
+     *Answer*: With the R programming language, if I compare myself from the summer quarter, I have learned a lot in R and can figure out how to do things most of the time. However, I still struggle occasionally, so I would say I am comfortable but not fully confident. I find Python syntax easier to remember compared to R.
+
+  - [ ] **7. What have you struggled with in the past in other graduate-level courses? Why?**
+
+    *Answer*: I struggled in the Statistics course. Since I returned to graduate school after a long break, I had forgotten the basics and found it difficult to catch up. Interpreting the variables and coefficients was especially challenging and confusing for me.
+
+  - [ ] **8. Of the courses you’re taking this quarter, which do you expect to be the most challenging? Most demanding?**
+
+    *Answer*: I feel that the most demanding course this quarter might be “EDS 241: Environmental Policy Evaluation”. The course requires a lot of reading, includes weekly quizzes that count toward the final grade, and has relatively long assignments. Since the course focuses on research design and interpretation, reading deeply into research papers and articles can sometimes be confusing.
+
+  - [ ] **9. What responsibilities do you have outside of school, and how do you want to balance them?**
+
+    *Answer*: I am working as a Teaching Assistant this quarter for a research related course in the sociology department. I have set a clear schedule. I have started preparing for my TA section at least a week in advance. I keep track of the time I spend on my work and aim to complete tasks within the allocated hours. I plan to avoid working beyond those hours so I can focus on my studies.
+
+  - [ ] **10. What activity(ies) (outside of school / work) brings you the most joy? How do you plan to incorporate that activity into your schedule this quarter (if at all)? If you are unable to do so, is there something else you can plan to do that will bring you similar joy?** 
+
+    *Answer*: I come from a landlocked country. I saw the ocean for the first time after moving here. I really enjoy the beaches and especially love watching sunsets. I often walk to the beach in the evening to see the sunset. Whenever I feel stressed, going to the ocean helps me feel calm. That’s the best part of living here.
+
+  - [ ] **11. What is a piece of media you enjoyed recently (e.g. music, book, movie, meme)?** 
+  
+  *Answer:* Answer: I didn’t get to watch any TV series or movies during the fall quarter. So, I binge watched many movies on winter break. One movie I especially enjoyed was the Nepali movie “Khusma,” which portrays real life experiences of people during the insurgency period in my country.
+  
